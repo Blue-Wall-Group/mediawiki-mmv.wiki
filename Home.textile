@@ -2,11 +2,11 @@
 
 
 
-                                        h1. Software Process Documentation
+                           <h1 align="center"> Software Process Documentation </h1>
 
-                                          h2. Team: Blue Wall Group
+                           <h2 align="center"> Team: Blue Wall Group </h2>
 
-                                                *Members:* 
+                           <h3 align="center"> Members: </h3> 
                                                Jesse Buck
                                                Daniel Collier
                                                Michael Cornacchio
