@@ -2,9 +2,9 @@
 
 
 
-                                        ** Software Process Documentation**
+                                        **Software Process Documentation**
 
-                                           Team: ****Blue Wall Group
+                                           Team: **Blue Wall Group**
 
                                                 Members: 
                                                Jesse Buck
@@ -13,7 +13,7 @@
                                                Hunter Hobbs
                                                Jaziel Pauda
 
-**Overview: **
+**Overview:**
 This wiki provides an overview of the Blue Wall Group’s senior project. Including the group’s vision and mission statements, team organization and communications, SDLCM, tools being utilized, and the professional standards the team will uphold.
 
 **Vision Statement:**
@@ -51,11 +51,13 @@ The software development life cycle model the Blue Wall Group will utilize is Sc
          hours needed to complete. The first sprint will begin 2/01/2018 and the final sprint will begin 4/26/2018.
 
 **Sprint Overviews:**
-Sprint 1: 2/01/2018  2/08/2018, 8 Points, 16 estimated hours.
-	User Stories: Process Documentation
-			    Presentation 1
-			    Semantic HTML Issue T161612
-			    Configure Github environment
+Sprint 1: 2/01/2018 to 2/08/2018, 8 Points, 16 estimated hours.
+	
+          User Stories: Process Documentation
+			Presentation 1
+			Semantic HTML Issue T161612
+			Configure Github environment
+          Retrospective: 
 
 **Tools:**
 Blue Wall Group will be utilizing MediaWiki-Vagrant as the development environment, more info can be found at https://www.mediawiki.org/wiki/How_to_become_a_MediaWiki_hacker#Set_up_your_development_environment
