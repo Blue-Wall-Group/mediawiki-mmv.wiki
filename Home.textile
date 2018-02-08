@@ -47,12 +47,8 @@ The software development life cycle model the Blue Wall Group will utilize is Sc
 	     <li> Presentation 6: TBD (probably finals week)
         </ul>
 
-	**Sprint Planning:**
-	 Each release will consist of the work of several week-long sprints. The sprints will take place from
-         Thursday to Thursday, with sprint planning taking place the Tuesday before the start of the sprint during
-         class time. The work scheduled for each sprint will be broken down into user stories that will be assigned
-         story points. Furthermore, each user story will be broken down into specific tasks that will be estimated in 
-         hours needed to complete. The first sprint will begin 2/01/2018 and the final sprint will begin 4/26/2018.
+**Sprint Planning:**
+Each release will consist of the work of several week-long sprints. The sprints will take place from Thursday to Thursday, with sprint planning taking place the Tuesday before the start of the sprint during class time. The work scheduled for each sprint will be broken down into user stories that will be assigned story points. Furthermore, each user story will be broken down into specific tasks that will be estimated in hours needed to complete. The first sprint will begin 2/01/2018 and the final sprint will begin 4/26/2018.
 
 **Sprint Overviews:**
 
@@ -68,7 +64,7 @@ User Stories:
 Retrospective:
 
 **Tools:**
-Blue Wall Group will be utilizing MediaWiki-Vagrant as the development environment, more info can be found at https://www.mediawiki.org/wiki/How_to_become_a_MediaWiki_hacker#Set_up_your_development_environment
+Blue Wall Group will be utilizing MediaWiki-Vagrant as the development environment, more info can be found at <a href="https://www.mediawiki.org/wiki/How_to_become_a_MediaWiki_hacker#Set_up_your_development_environment"> Setting up your development environment </a>
 
 Slack for internal communication: bluewallgroup.slack.com
 CA Agile Central will be utilized as the project management tool, and provide project metrics.
