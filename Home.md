@@ -44,11 +44,11 @@ The software development life cycle model the Blue Wall Group will utilize is Sc
 		Presentation 5: start date: 4/12/2018 ; end date: 5/03/2018
 		Presentation 6: TBD (probably finals week)
 	**Sprint Planning:**
-	 Each release will consist of the work of several week-long sprints. The sprints will take place from Thursday to 
-         Thursday, with sprint planning taking place the Tuesday before the start of the sprint during class time. The 
-         work scheduled for each sprint will be broken down into user stories that will be assigned story points. 
-         Furthermore, each user story will be broken down into specific tasks that will be estimated in hours needed to 
-         complete. The first sprint will begin 2/01/2018 and the final sprint will begin 4/26/2018.
+	 Each release will consist of the work of several week-long sprints. The sprints will take place from
+         Thursday to Thursday, with sprint planning taking place the Tuesday before the start of the sprint during
+         class time. The work scheduled for each sprint will be broken down into user stories that will be assigned
+         story points. Furthermore, each user story will be broken down into specific tasks that will be estimated in 
+         hours needed to complete. The first sprint will begin 2/01/2018 and the final sprint will begin 4/26/2018.
 
 **Sprint Overviews:**
 Sprint 1: 2/01/2018  2/08/2018, 8 Points, 16 estimated hours.
@@ -56,6 +56,7 @@ Sprint 1: 2/01/2018  2/08/2018, 8 Points, 16 estimated hours.
 			    Presentation 1
 			    Semantic HTML Issue T161612
 			    Configure Github environment
+
 **Tools:**
 Blue Wall Group will be utilizing MediaWiki-Vagrant as the development environment, more info can be found at https://www.mediawiki.org/wiki/How_to_become_a_MediaWiki_hacker#Set_up_your_development_environment
 
