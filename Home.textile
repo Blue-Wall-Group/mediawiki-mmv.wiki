@@ -2,11 +2,11 @@
 
 
 
-                                        Software Process Documentation
+                                        h1. Software Process Documentation
 
-                                           Team: Blue Wall Group
+                                          h2. Team: Blue Wall Group
 
-                                                Members: 
+                                                *Members:* 
                                                Jesse Buck
                                                Daniel Collier
                                                Michael Cornacchio
