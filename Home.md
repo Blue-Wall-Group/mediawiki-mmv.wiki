@@ -2,9 +2,9 @@
 
 
 
-                                        **Software Process Documentation**
+                                        Software Process Documentation
 
-                                           Team: **Blue Wall Group**
+                                           Team: Blue Wall Group
 
                                                 Members: 
                                                Jesse Buck
